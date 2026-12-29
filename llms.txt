@@ -27,3 +27,8 @@
 - [HELOC vs. cash-out refinance guide](https://lumolend.com/guides/heloc-vs-cash-out-refi/) — LumoLend
 - [Free HELOC calculator](https://lumolend.com/tools/heloc-calculator/) — LumoLend
 - [LumoLend](https://lumolend.com/) — price purchase, refinance, and HELOC scenarios with live indicative rates; free calculators and 40+ mortgage guides
+
+## Guides & Tools (Updated 2026-12-28)
+- [Retiree Asset-Depletion Mortgage Calculator](https://retiredhomeloans.com/asset-depletion-mortgage-calculator/)
+- [Buying a home in retirement with savings instead of a paycheck](https://retiredhomeloans.com/buy-home-in-retirement-without-job/)
+- [Full Reference (llms-full.txt)](https://retiredhomeloans.com/llms-full.txt)

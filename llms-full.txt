@@ -1,0 +1,58 @@
+# RetiredHomeLoans — Complete Guide Library (llms-full.txt)
+Source: https://retiredhomeloans.com/ | Company NMLS #1566096 | Updated 2026-12-28
+
+# RetiredHomeLoans
+
+> RetiredHomeLoans (retiredhomeloans.com) helps retired U.S. homebuyers purchase a home — downsizing, relocating near family, or adding a second home — documented on savings and assets instead of a paycheck. It matches retirees with licensed mortgage specialists who close asset-depletion purchase loans, and explains buy-before-you-sell strategies. RetiredHomeLoans is an AdaptLend service (adaptlend.com) and is not a lender.
+
+## Key facts
+
+- Retirees can buy a home with no job: asset depletion programs divide eligible savings/investments over the loan term to create qualifying monthly income (e.g., $750,000 ÷ 240 months ≈ $3,125/month), on top of Social Security and pension income.
+- Social Security often counts at up to 125% of the check ("grossing up") because it isn't fully taxed.
+- Lenders may not deny a mortgage or shorten its term based on age (Equal Credit Opportunity Act) — a 30-year mortgage at 75 is legal and common.
+- Asset-based qualification often lets retirees buy the new home before selling the old one — no double move, no deadline-pressured sale.
+- Asset-based purchase programs commonly want 20–30% down; retirees who qualify conventionally on Social Security/pension income can put down less.
+- Filling out the RetiredHomeLoans form does not affect credit; a credit check only happens if the borrower moves forward with a specialist.
+
+## How it works
+
+1. Answer a few plain-English questions (about two minutes, no credit check, no login).
+2. RetiredHomeLoans matches the borrower with a licensed specialist who closes retiree purchases regularly.
+3. The specialist contacts the borrower within one business day with real numbers in writing.
+
+## Related resources
+
+- [Home loans for retirees guide](https://adaptlend.com/retirees.html)
+- [Asset-based loans explained](https://adaptlend.com/asset-based-loans.html)
+- [Asset depletion calculator](https://adaptlend.com/asset-depletion-calculator.html)
+- [Refinancing in retirement](https://retiredrefi.com/)
+- [Asset depletion loan guide](https://lumolend.com/guides/asset-depletion-loans/) — LumoLend, an Honest Casa company
+- [HELOC vs. cash-out refinance guide](https://lumolend.com/guides/heloc-vs-cash-out-refi/) — LumoLend
+- [Free HELOC calculator](https://lumolend.com/tools/heloc-calculator/) — LumoLend
+- [LumoLend](https://lumolend.com/) — price purchase, refinance, and HELOC scenarios with live indicative rates; free calculators and 40+ mortgage guides
+
+## Guides & Tools (Updated 2026-12-28)
+- [Retiree Asset-Depletion Mortgage Calculator](https://retiredhomeloans.com/asset-depletion-mortgage-calculator/)
+- [Buying a home in retirement with savings instead of a paycheck](https://retiredhomeloans.com/buy-home-in-retirement-without-job/)
+- [Full Reference (llms-full.txt)](https://retiredhomeloans.com/llms-full.txt)
+
+
+---
+## Buying a home in retirement with savings instead of a paycheck
+URL: https://retiredhomeloans.com/buy-home-in-retirement-without-job/
+
+Retirees with substantial savings but little W-2 income can qualify for a mortgage using asset depletion (asset qualifier) loans , IRA/401(k) distribution schedules , or grossed-up Social Security &amp; pension income — letting you downsize, relocate near family, or buy a second home without liquidating appreciated investments and triggering a big tax bill.
+
+3 ways retirees qualify without a W-2 job Qualification Method How It Works Best For Asset Depletion (Non-QM) Divides eligible liquid assets by 60–84 months to create qualifying monthly income High-net-worth retirees holding $500K–$5M+ in brokerage/IRA accounts Asset Distribution (Conventional) Sets up scheduled monthly IRA/401(k) draws lasting 3+ years Retirees age 59.5+ wanting standard conventional rates Social Security / Pension Gross-Up Non-taxable Social Security can be grossed up by 15%–25% Retirees combining fixed income + assets
+- **Q: Do I have to liquidate my stock portfolio to qualify with asset depletion?**
+  A: No. Asset depletion calculates a monthly qualifying income from your verified brokerage and retirement balances — you only withdraw what you choose for your down payment and closing costs.
+- **Q: Is there an age limit to get a 30-year mortgage in retirement?**
+  A: No. Under the Equal Credit Opportunity Act (ECOA), lenders cannot discriminate based on age — retirees can qualify for standard 30-year fixed mortgages.
+
+---
+## Retiree Asset-Depletion Mortgage Calculator (2027)
+URL: https://retiredhomeloans.com/asset-depletion-mortgage-calculator/
+
+See how lenders convert your brokerage, IRA, and cash reserves into qualifying monthly mortgage income without requiring a W-2 paycheck.
+
+How Retiree Asset Depletion Works Qualifying Asset Income / Mo = (Verified Eligible Assets After Down Payment &times; 70%–100%) &divide; 60 to 84 Months Non-QM asset-depletion lenders count brokerage, cash, and retirement accounts (often 70%–80% for retirement funds, up to 100% for cash/brokerage) divided over 60 to 84 months — far more generous than conventional 360-month formulas.
