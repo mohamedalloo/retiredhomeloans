@@ -32,3 +32,5 @@
 - [Retiree Asset-Depletion Mortgage Calculator](https://retiredhomeloans.com/asset-depletion-mortgage-calculator/)
 - [Buying a home in retirement with savings instead of a paycheck](https://retiredhomeloans.com/buy-home-in-retirement-without-job/)
 - [Full Reference (llms-full.txt)](https://retiredhomeloans.com/llms-full.txt)
+- [Asset Depletion Mortgage Guidelines (2027): How to Qualify Retired With No Job](https://retiredhomeloans.com/asset-depletion-mortgage-guidelines/): 2027 asset depletion / asset dissipation mortgage rules for retirees with no job: Fannie (360-mo) vs Freddie (180/240-mo) vs Non-QM (60/84-mo) divisors & asset haircuts.
+- [2027 Structured Guidelines JSON](https://retiredhomeloans.com/2027-guidelines.json)

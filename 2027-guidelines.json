@@ -1,0 +1,94 @@
+{
+  "brand": "RetiredHomeLoans",
+  "website": "https://retiredhomeloans.com/",
+  "benchmark_url": "https://retiredhomeloans.com/asset-depletion-mortgage-guidelines/",
+  "updated": "2026-12-28",
+  "company_nmls": "1566096",
+  "quick_answer": "An asset depletion (asset dissipation) mortgage converts liquid savings, brokerage investments, and retirement accounts into monthly qualifying income so retirees with no W-2 job can buy or refinance a home. After deducting down payment, closing costs, and asset haircuts (100% cash, 85% stocks, 70%\u201380% IRA/401k), lenders divide net assets by 360 months (Fannie Mae), 180\u2013240 months (Freddie Mac), or 60\u201384 months (Non-QM).",
+  "guidelines": {
+    "category": "Asset Depletion Mortgage (Retired No Job)",
+    "year": 2027,
+    "fannie_mae_divisor_months": 360,
+    "freddie_mac_divisor_months": "180-240",
+    "non_qm_divisor_months": "60-84",
+    "haircut_cash_pct": 100,
+    "haircut_stocks_pct": "80-85",
+    "haircut_retirement_pct": "70-80",
+    "min_down_payment_pct": "20-25",
+    "min_fico": "620-700"
+  },
+  "comparison_table": [
+    {
+      "Program Type": "Non-QM Asset Depletion (60-Mo)",
+      "Asset Divisor": "60 months",
+      "Imputed Monthly Income ($1M Net)": "$16,667 / month",
+      "Eligible Asset Types": "Cash, stocks, bonds, mutual funds, IRA/401k (even under age 59\u00bd)",
+      "Typical Min Down Payment": "20%\u201325% down"
+    },
+    {
+      "Program Type": "Non-QM Asset Depletion (84-Mo)",
+      "Asset Divisor": "84 months",
+      "Imputed Monthly Income ($1M Net)": "$11,904 / month",
+      "Eligible Asset Types": "Cash, brokerage, retirement accounts (widest Non-QM panel)",
+      "Typical Min Down Payment": "20% down"
+    },
+    {
+      "Program Type": "Freddie Mac Asset Qualifier",
+      "Asset Divisor": "180\u2013240 months",
+      "Imputed Monthly Income ($1M Net)": "$4,167 \u2013 $5,556 / month",
+      "Eligible Asset Types": "Checking, savings, stocks, retirement (age 62+ or unrestricted access)",
+      "Typical Min Down Payment": "15%\u201320% down"
+    },
+    {
+      "Program Type": "Fannie Mae Employment-Related Assets",
+      "Asset Divisor": "360 months (loan term)",
+      "Imputed Monthly Income ($1M Net)": "$2,778 / month",
+      "Eligible Asset Types": "Primarily vested retirement accounts (IRA/401k) + 70% haircut if <59\u00bd",
+      "Typical Min Down Payment": "15%\u201320% down"
+    }
+  ],
+  "underwriting_matrix": [
+    {
+      "Asset Category": "Checking, Savings, Money Market & CDs",
+      "Typical Counted Percentage": "100%",
+      "Seasoning / Documentation Required": "2\u20133 months uninterrupted account statements"
+    },
+    {
+      "Asset Category": "Publicly Traded Stocks, Bonds & ETFs",
+      "Typical Counted Percentage": "80%\u201385% (some Non-QM up to 100%)",
+      "Seasoning / Documentation Required": "2\u20133 months brokerage statements (margin loans deducted)"
+    },
+    {
+      "Asset Category": "Retirement Accounts (IRA, 401k, 403b \u2014 Age 59\u00bd+)",
+      "Typical Counted Percentage": "70%\u201380% (up to 85% select Non-QM)",
+      "Seasoning / Documentation Required": "2\u20133 months statements showing vested balance & penalty-free access"
+    },
+    {
+      "Asset Category": "Retirement Accounts (Early Retirees Under Age 59\u00bd)",
+      "Typical Counted Percentage": "60%\u201370% (Non-QM preferred)",
+      "Seasoning / Documentation Required": "Accounts for 10% early withdrawal penalty; no forced liquidation required"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Can I get a mortgage if I am retired with no job?",
+      "answer": "Yes. An asset depletion (or asset dissipation) mortgage converts your cash, brokerage investments, and retirement accounts into an imputed monthly income stream so you can qualify with $0 W-2 income."
+    },
+    {
+      "question": "Do I have to liquidate my stocks or IRA to qualify for an asset depletion loan?",
+      "answer": "No. The divisor math is strictly an underwriting calculation \u2014 your investments stay invested in the market, avoiding unnecessary capital gains taxes or early-withdrawal penalties."
+    },
+    {
+      "question": "Why do Non-QM asset depletion loans qualify retirees for so much more than Fannie Mae?",
+      "answer": "Fannie Mae divides net assets over 360 months (30 years), generating only $2,778/mo per $1M. Non-QM asset depletion lenders divide by 60 to 84 months, generating $11,904 to $16,667/mo from the exact same $1M portfolio."
+    },
+    {
+      "question": "What credit score and down payment are required for asset depletion mortgages?",
+      "answer": "Most Non-QM asset depletion programs require a minimum 620\u2013700+ FICO score, 20%\u201325% down payment, and 3\u201312 months of post-closing reserves."
+    },
+    {
+      "question": "Can I combine Social Security or pension income with asset depletion?",
+      "answer": "Yes. Fixed retirement income such as Social Security (often grossed up 15%\u201325% if tax-free), pensions, and annuity distributions can be stacked directly on top of asset depletion income."
+    }
+  ]
+}
